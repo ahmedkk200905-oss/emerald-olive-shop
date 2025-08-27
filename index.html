@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emerald Olive</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #064e3b;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 2rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    header p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: #d1d5db;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+    @media(min-width: 768px) {
+      main {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .card {
+      background: #065f46;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .card img {
+      width: 250px;
+      height: 250px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+    }
+    .card h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      color: #d1d5db;
+    }
+    .price {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+    button {
+      background: #facc15;
+      color: black;
+      padding: 0.5rem 1.2rem;
+      border: none;
+      border-radius: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #eab308;
+    }
+    footer {
+      margin-top: 2rem;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Emerald Olive</h1>
+    <p>Emerald Olive is not just olive oil, it is luxury in a bottle. Each olive is handpicked in El Arish, Sinai, ensuring the highest quality and flavor. With its elegant design and rich taste, Emerald Olive is not only for your table but also a gift of distinction.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="olive-bottle.png" alt="1L Olive Oil Bottle">
+      <h2>1L Luxury Olive Oil Bottle</h2>
+      <p>Handpicked olives from El Arish, Sinai. Each olive is carefully selected one by one to create this premium extra virgin olive oil. A perfect gift for yourself or your loved ones.</p>
+      <p class="price">3,000 EGP</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="olive-box.png" alt="Gift Box (4 Bottles)">
+      <h2>Gift Box (4 Bottles)</h2>
+      <p>A luxurious box of 4 bottles of Emerald Olive. Elegant, refined, and perfect as a gift to share with family, friends, or business partners.</p>
+      <p class="price">10,000 EGP</p>
+      <button>Add to Cart</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Emerald Olive. All rights reserved.</p>
+  </footer>
+</body>
+</html>
